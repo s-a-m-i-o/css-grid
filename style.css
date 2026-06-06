@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --fundo:#220114;
+    --titulo:#811628;
+    --sub:#BD3038;
+    --texto:#F8B068;
+    --texto-outros:#FF7E57;
+    --branco:#fff;
+    --preto:#000;
+
+    --font-principal:"Nunito", sans-serif;
+    --font-sub:"Roboto", sans-serif;
+    --font-texto:"Iosevka Charon", monospace;
+
+    --espacamento:1rem;
+    --caso-precise:10px;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--branco);
+    font-family: var(--font-principal);
+
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 80px 1fr 60px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--texto);
+    font-family: var(--font-texto);
+}
+
+header {
+    background-color: var(--titulo);
+    grid-column: 1/3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+header.cabecalho img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50px;
+}
+
+.cabecalho::after {
+    content: " ";
+    display: block;
+    width: 70px;
+    height: 70px;
+}
+
+aside {
+    background-color:var(--sub);
+    padding: 5px;
+}
+
+.lateral .menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height: 100%;
+}
+
+.lateral .menu .link {
+    border: 1px solid var(--preto);
+    padding: 1rem 3.12rem;
+    background-color: var(--texto-outros);
+    color: var(--preto);
+    transition:transform .5s ease, box-shadow .4s ease-in;
+}
+
+.lateral .menu .link:hover {
+    transform: translate(5px, -3px);
+    box-shadow: 1px 3px 15px 0.9px black;
+}
+
+main {
+    padding: 5px;
+}
+
+.cards-internos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.cards-internos .card {
+    width: 200px;
+    height: auto;
+    border-radius: 3px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    margin: var(--caso-precise);
+    box-shadow: 3px 7px 30px black;
+    background-color: var(--preto);
+    border: 2px solid var(--texto-outros);
+}
+
+.cards-internos .card img {
+    width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color:var(--titulo);    
+    grid-column: 1/3;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
